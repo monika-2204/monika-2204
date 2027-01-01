@@ -58,11 +58,7 @@ Developing a web-based ATS Resume Analyzer to help job seekers evaluate their re
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=monika-2204&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-</p>📚 Relevant Coursework
-
-- Data Structures and Algorithms
-- Object-Oriented Programming
-- Operating Systems
+</p>
 
 🤝 <b>Connect With Me</b>
 
