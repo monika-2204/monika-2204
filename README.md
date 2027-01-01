@@ -1,4 +1,4 @@
-<b>Hi there! 👋 I'm Monika</b>
+<b>Hi 👋 I'm Monika</b>
 
 🎓 B.Tech Computer Science Engineering Student | Gautam Buddha University
 
