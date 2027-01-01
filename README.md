@@ -53,11 +53,13 @@ Developing a web-based ATS Resume Analyzer to help job seekers evaluate their re
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=monika-2204&theme=tokyonight&hide_border=true" />
-</p>📈 GitHub Contribution Graph
+</p>
+📈<b>GitHub Contribution Graph</b>
+<br>
 <br>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=monika-2204&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=monika-2204&theme=tokyo-night&hide_border=true&area=true" width="60%"/>
 </p>
 
 🤝 <b>Connect With Me</b>
